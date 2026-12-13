@@ -1,0 +1,23 @@
+#1
+class Cat(Animal):
+
+    def speak(self):
+        return f'{self.name} meows.'
+#2
+import random
+
+class Ghost(object):
+  def __init__(self):
+    self.color = random.choice(["white", "yellow", "purple", "red"])
+#3
+class Human:
+    pass
+
+class Man(Human):
+    pass
+
+class Woman(Human):
+    pass
+
+def God():
+    return [Man(), Woman()]
