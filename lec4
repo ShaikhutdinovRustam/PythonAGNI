@@ -1,0 +1,15 @@
+#1
+def square(n):
+    return n ** 2
+#2
+def past(h, m, s):
+    return (3600*h + 60*m + s) * 1000
+#3
+def find_average(nums):
+    return sum(nums) / len(nums) if nums else 0
+#4
+def is_square(n):    
+    return n >= 0 and (n**0.5) % 1 == 0
+#5
+def opposite(number):
+    return -number
